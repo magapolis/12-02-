@@ -1,0 +1,11 @@
+```json
+{
+  "appId": "com.senior.homecare",
+  "appName": "AI시니어홈케어",
+  "webDir": "www",
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https"
+  }
+}
+```
